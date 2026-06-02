@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.DS_Store
+db/
+uploads/
+test.pdf
+models/
+*.gguf
+venv/
+.venv/

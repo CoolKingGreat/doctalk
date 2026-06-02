@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Editor
+.vscode/
+.idea/
+
+# Project artifacts
+backend/models/
+backend/db/
+backend/uploads/
+backend/temp_*
+backend/test.pdf
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Logs
+*.log

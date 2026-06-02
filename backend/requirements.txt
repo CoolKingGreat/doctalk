@@ -1,0 +1,22 @@
+# FastAPI & server
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.10
+python-multipart>=0.0.20
+
+# RAG pipeline
+langchain>=0.3
+langchain-community>=0.3
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+langchain-huggingface>=0.1
+sentence-transformers>=3.3
+rank-bm25>=0.2.2
+torch>=2.5
+
+# Model engines
+llama-cpp-python>=0.3
+faiss-cpu>=1.9
+
+# PDF loader
+pymupdf>=1.25
